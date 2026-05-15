@@ -19,7 +19,7 @@ To run this project, ensure you have the following versions installed:
 
 1.  **Clone the Repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/harsh19pujara/ocr_scanner.git
     cd ocr_scanner
     ```
 2.  **Install Dependencies**:
